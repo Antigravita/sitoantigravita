@@ -8,3 +8,5 @@
 .home-services-grid h3{margin-top:0}
 .home-services-grid ul{list-style:none;padding-left:0}
 @media(max-width:768px){.home-services-grid{grid-template-columns:1fr}}
+
+.faq-answer p a{color:#0a6b3f;font-weight:600}
