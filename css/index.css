@@ -10,3 +10,4 @@
 @media(max-width:768px){.home-services-grid{grid-template-columns:1fr}}
 
 .faq-answer p a{color:#0a6b3f;font-weight:600}
+.checkerboard-row .text-col p a{color:#0a6b3f;font-weight:600}
