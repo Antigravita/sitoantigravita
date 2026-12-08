@@ -24,3 +24,5 @@
   .image-column{flex:none;width:100%;max-width:420px;margin:0 auto;position:static;top:auto}
 }
 @media(max-width:560px){.m-card-body strong{font-size:1.12rem}}
+
+.bio-text p a{color:#0a6b3f;font-weight:600}
